@@ -34,5 +34,7 @@ export function getAllPosts(): BlogPost[] {
 }
 
 export function getLatestPosts(limit = 3): BlogPost[] {
-  return getAllPosts().slice(0, limit);
+  return getAllPosts()
+    .filter((post) => post.contentType === "blog")
+    .slice(0, limit);
 }

@@ -12,15 +12,15 @@ export function SectionHeading({
   return (
     <div className="max-w-3xl space-y-4">
       {eyebrow ? (
-        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-sky-400">
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#1F2A78]">
           {eyebrow}
         </p>
       ) : null}
-      <h2 className="text-3xl font-semibold tracking-tight text-slate-50 md:text-4xl">
+      <h2 className="text-3xl font-semibold tracking-tight text-[#111827] md:text-4xl">
         {title}
       </h2>
       {description ? (
-        <p className="text-base leading-7 text-slate-400 md:text-lg">
+        <p className="text-base leading-8 text-slate-600 md:text-lg">
           {description}
         </p>
       ) : null}

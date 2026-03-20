@@ -5,6 +5,7 @@ excerpt: "When a program starts slipping, most organizations add reporting. What
 category: "Delivery & Execution"
 author: "David Campodonico"
 slug: "delivery-under-pressure"
+contentType: "blog"
 ---
 
 When delivery gets shaky, the instinct is usually the same: add another meeting, ask for another status view, and tighten reporting.

@@ -1,0 +1,55 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="orbital" x1="40" y1="36" x2="214" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F5EAA"/>
+      <stop offset="1" stop-color="#163A70"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="74" y1="146" x2="170" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#234B87"/>
+      <stop offset="1" stop-color="#3D73C9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="44" fill="white"/>
+
+  <path
+    d="M42 142C55 87 101 50 157 50C177 50 196 55 212 65"
+    stroke="url(#orbital)"
+    stroke-width="16"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M211 66L194 64L203 49"
+    fill="url(#orbital)"
+  />
+
+  <path
+    d="M218 117C207 171 162 208 102 208C80 208 60 203 43 193"
+    stroke="url(#orbital)"
+    stroke-width="16"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M45 193L61 194L53 209"
+    fill="url(#orbital)"
+  />
+
+  <rect x="77" y="132" width="20" height="44" rx="6" fill="url(#bars)"/>
+  <rect x="107" y="112" width="20" height="64" rx="6" fill="url(#bars)"/>
+  <rect x="137" y="89" width="20" height="87" rx="6" fill="url(#bars)"/>
+
+  <path
+    d="M75 171C89 156 103 145 118 136C130 129 142 118 157 103"
+    stroke="#1B4078"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M157 103L154 118L171 112"
+    fill="#1B4078"
+  />
+</svg>

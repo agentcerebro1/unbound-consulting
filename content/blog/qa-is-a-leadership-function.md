@@ -5,6 +5,7 @@ excerpt: "Quality problems are often leadership problems in disguise. If teams o
 category: "Leadership"
 author: "David Campodonico"
 slug: "qa-is-a-leadership-function"
+contentType: "blog"
 ---
 
 A lot of teams say they care about quality.

@@ -8,19 +8,19 @@ interface InsightCardProps {
 
 export function InsightCard({ post }: InsightCardProps) {
   return (
-    <article className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-sky-400/40 hover:bg-white/[0.05]">
-      <div className="mb-4 flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.16em] text-slate-400">
+    <article className="rounded-2xl border border-[#D9E2F0] bg-white p-6 shadow-[0_8px_24px_rgba(31,42,120,0.05)] transition hover:border-[#1F2A78]/30 hover:shadow-[0_14px_32px_rgba(31,42,120,0.10)]">
+      <div className="mb-4 flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.16em] text-slate-500">
         <span>{post.category}</span>
         <span className="h-1 w-1 rounded-full bg-slate-400" />
         <span>{formatDate(post.date)}</span>
       </div>
-      <h3 className="text-xl font-semibold tracking-tight text-slate-50">
+      <h3 className="text-xl font-semibold tracking-tight text-[#111827]">
         <Link href={`/blog/${post.slug}`}>{post.title}</Link>
       </h3>
-      <p className="mt-3 text-sm leading-7 text-slate-400">{post.excerpt}</p>
+      <p className="mt-3 text-sm leading-8 text-slate-600">{post.excerpt}</p>
       <Link
         href={`/blog/${post.slug}`}
-        className="mt-5 inline-flex text-sm font-medium text-sky-400 hover:text-white"
+        className="mt-5 inline-flex text-sm font-medium text-[#1F2A78] hover:text-[#173A70]"
       >
         Read insight →
       </Link>

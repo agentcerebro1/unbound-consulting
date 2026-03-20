@@ -37,25 +37,27 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     const post = getPostBySlug(slug);
 
     return (
-      <article className="mx-auto max-w-3xl px-6 py-20">
-        <div className="mb-8 flex flex-wrap gap-3 text-xs uppercase tracking-[0.16em] text-slate-400">
-          <span>{post.category}</span>
-          <span className="h-1 w-1 rounded-full bg-slate-400" />
-          <span>{formatDate(post.date)}</span>
-          <span className="h-1 w-1 rounded-full bg-slate-400" />
-          <span>{post.author}</span>
-        </div>
+      <div className="bg-[#F4F7FC]">
+        <article className="mx-auto max-w-3xl px-6 py-20">
+          <div className="mb-8 flex flex-wrap gap-3 text-xs uppercase tracking-[0.16em] text-slate-500">
+            <span>{post.category}</span>
+            <span className="h-1 w-1 rounded-full bg-slate-400" />
+            <span>{formatDate(post.date)}</span>
+            <span className="h-1 w-1 rounded-full bg-slate-400" />
+            <span>{post.author}</span>
+          </div>
 
-        <h1 className="text-4xl font-semibold tracking-tight text-slate-50 md:text-5xl">
-          {post.title}
-        </h1>
+          <h1 className="text-4xl font-semibold tracking-tight text-[#111827] md:text-5xl">
+            {post.title}
+          </h1>
 
-        <p className="mt-6 text-lg leading-8 text-slate-300">{post.excerpt}</p>
+          <p className="mt-6 text-lg leading-8 text-slate-600">{post.excerpt}</p>
 
-        <div className="mt-12 rounded-3xl border border-white/10 bg-white/[0.03] p-8 md:p-10">
-          <Prose html={post.content} />
-        </div>
-      </article>
+          <div className="mt-12 rounded-3xl border border-[#D9E2F0] bg-white p-8 shadow-[0_12px_30px_rgba(31,42,120,0.05)] md:p-10">
+            <Prose html={post.content} />
+          </div>
+        </article>
+      </div>
     );
   } catch {
     notFound();

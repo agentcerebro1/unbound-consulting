@@ -27,10 +27,10 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-5 rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8"
+      className="space-y-5 rounded-3xl border border-[#D9E2F0] bg-white p-6 shadow-[0_10px_30px_rgba(31,42,120,0.06)] md:p-8"
     >
       <div>
-        <label htmlFor="name" className="mb-2 block text-sm font-medium text-slate-50">
+        <label htmlFor="name" className="mb-2 block text-sm font-medium text-[#111827]">
           Name
         </label>
         <input
@@ -40,13 +40,13 @@ export function ContactForm() {
           required
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full rounded-xl border border-white/10 bg-[#0a0f1a] px-4 py-3 text-slate-50 outline-none transition placeholder:text-slate-500 focus:border-sky-400"
+          className="w-full rounded-xl border border-[#D9E2F0] bg-[#F8FBFF] px-4 py-3 text-[#111827] outline-none transition placeholder:text-slate-400 focus:border-[#1F2A78]"
           placeholder="Your name"
         />
       </div>
 
       <div>
-        <label htmlFor="email" className="mb-2 block text-sm font-medium text-slate-50">
+        <label htmlFor="email" className="mb-2 block text-sm font-medium text-[#111827]">
           Email
         </label>
         <input
@@ -56,13 +56,13 @@ export function ContactForm() {
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full rounded-xl border border-white/10 bg-[#0a0f1a] px-4 py-3 text-slate-50 outline-none transition placeholder:text-slate-500 focus:border-sky-400"
+          className="w-full rounded-xl border border-[#D9E2F0] bg-[#F8FBFF] px-4 py-3 text-[#111827] outline-none transition placeholder:text-slate-400 focus:border-[#1F2A78]"
           placeholder="you@company.com"
         />
       </div>
 
       <div>
-        <label htmlFor="message" className="mb-2 block text-sm font-medium text-slate-50">
+        <label htmlFor="message" className="mb-2 block text-sm font-medium text-[#111827]">
           Message
         </label>
         <textarea
@@ -72,7 +72,7 @@ export function ContactForm() {
           rows={7}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          className="w-full rounded-xl border border-white/10 bg-[#0a0f1a] px-4 py-3 text-slate-50 outline-none transition placeholder:text-slate-500 focus:border-sky-400"
+          className="w-full rounded-xl border border-[#D9E2F0] bg-[#F8FBFF] px-4 py-3 text-[#111827] outline-none transition placeholder:text-slate-400 focus:border-[#1F2A78]"
           placeholder="What are you trying to move forward?"
         />
       </div>
@@ -80,19 +80,19 @@ export function ContactForm() {
       <div className="flex flex-col gap-3 sm:flex-row">
         <button
           type="submit"
-          className="rounded-full bg-sky-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:opacity-90"
+          className="rounded-full bg-[#1F2A78] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#173A70]"
         >
           Send Inquiry
         </button>
         <a
           href={`mailto:${siteConfig.email}`}
-          className="rounded-full border border-white/10 px-5 py-3 text-sm font-medium text-slate-50 transition hover:border-sky-400/40 hover:bg-white/[0.03]"
+          className="rounded-full border border-[#D9E2F0] bg-white px-5 py-3 text-sm font-medium text-slate-700 transition hover:border-[#1F2A78] hover:text-[#1F2A78]"
         >
           Email Directly
         </a>
       </div>
 
-      <p className="text-sm leading-6 text-slate-400">
+      <p className="text-sm leading-7 text-slate-500">
         This form uses your default email client for a no-backend, low-maintenance
         setup. Future agents can swap this component for an API route or provider
         without changing the page structure.

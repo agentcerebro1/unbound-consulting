@@ -5,6 +5,7 @@ excerpt: "The technical path matters, but cloud programs usually struggle becaus
 category: "AI & Cloud"
 author: "David Campodonico"
 slug: "cloud-programs-dont-fail-on-technology"
+contentType: "blog"
 ---
 
 Most cloud transformations start with a technical story.

@@ -1,28 +1,26 @@
 import { SectionHeading } from "@/components/section-heading";
-import { InsightCard } from "@/components/insight-card";
+import { ContentHubClient } from "@/components/content-hub-client";
 import { getAllPosts } from "@/lib/blog";
 
 export const metadata = {
-  title: "Insights | Unbound Consulting LLC",
+  title: "Blog and Testimonials | Unbound Consulting LLC",
   description:
-    "Articles on AI, cloud, delivery execution, leadership, QA, and DevOps."
+    "Articles, testimonials, and news on cloud, delivery execution, leadership, QA, and DevOps"
 };
 
 export default function BlogIndexPage() {
   const posts = getAllPosts();
 
   return (
-    <div className="mx-auto max-w-6xl px-6 py-20">
-      <SectionHeading
-        eyebrow="Insights"
-        title="Useful thinking for leaders responsible for delivery."
-        description="Focused perspectives on cloud, execution, leadership, and quality from the operator side of the table."
-      />
+    <div className="bg-[#EEF4FF]">
+      <div className="mx-auto max-w-6xl px-6 py-20">
+        <SectionHeading
+          eyebrow="Blog and testimonials"
+          title="Useful thinking, client proof, and recent updates"
+          description="Explore thought leadership, client feedback, and recent updates using search, content type, and date filters"
+        />
 
-      <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {posts.map((post) => (
-          <InsightCard key={post.slug} post={post} />
-        ))}
+        <ContentHubClient items={posts} />
       </div>
     </div>
   );

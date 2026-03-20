@@ -8,7 +8,7 @@ export function HighlightStrip({ items }: HighlightStripProps) {
       {items.map((item) => (
         <div
           key={item}
-          className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm leading-7 text-slate-400"
+          className="rounded-2xl border border-[#D9E2F0] bg-white p-5 text-sm leading-7 text-slate-600 shadow-[0_8px_24px_rgba(31,42,120,0.05)]"
         >
           {item}
         </div>
